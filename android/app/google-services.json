@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939271990762",
+    "project_id": "clonwhats-tecnm",
+    "storage_bucket": "clonwhats-tecnm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939271990762:android:f934d0954893abed76d693",
+        "android_client_info": {
+          "package_name": "com.example.clonwhats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoA06Ejw1AfyUVpd2NNcSCfW_rJ3hah3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
